@@ -8,6 +8,7 @@
 * Python 3.13.x (install or upgrade)
   * From a local terminal, execute `python -V` to determine if already available and at version 3.13.x
   * Downloads: https://www.python.org/downloads
+  * After installation, executing `python -V` in a local terminal must return a `3.13.x` value in order to proceed. If a version of `3.12.x` or earlier is returned or `python` cannot be found, then troubleshooting and profile configuration updates with the help of a mentor should be done for the robot project tasks and scripts to execute correctly.
 * Visual Studio Code (latest)
   * Downloads: https://code.visualstudio.com
   * _Note: this install is separate and standalone from the custom integrated version of VSCode that comes with WPILib tools_
