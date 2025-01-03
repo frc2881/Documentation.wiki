@@ -2,7 +2,9 @@
 * Git (latest)
   * From a local terminal, execute `git -v` to determine if already available   
   * Downloads: https://git-scm.com/downloads
-  * IMPORTANT: after installing all software tools, ask a programming mentor to help configure the shared team GitHub account for your local development environment
+  * IMPORTANT: after installing all software tools, ask a programming mentor to help securely connect and configure the shared team GitHub account for your local development environment. After connecting the shared account via two-factor auth, you or the mentor will run these commands in a terminal to complete the configuration steps:
+    * `git config --global user.name "Lady Cans"`
+    * `git config --global user.email "frc2881@gmail.com"`
 * Python 3.13.x (install or upgrade)
   * From a local terminal, execute `python -V` to determine if already available and at version 3.13.x
   * Downloads: https://www.python.org/downloads
