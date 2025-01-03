@@ -2,6 +2,7 @@
 * Git (latest)
   * From a local terminal, execute `git -v` to determine if already available   
   * Downloads: https://git-scm.com/downloads
+  * IMPORTANT: after installing all software tools, ask a programming mentor to help configure the shared team GitHub account for your local development environment
 * Python 3.13.x (install or upgrade)
   * From a local terminal, execute `python -V` to determine if already available and at version 3.13.x
   * Downloads: https://www.python.org/downloads
@@ -9,7 +10,6 @@
   * Downloads: https://code.visualstudio.com
   * _Note: this install is separate and standalone from the custom integrated version of VSCode that comes with WPILib tools_
   * Open VSCode and install the standard Python extensions: https://marketplace.visualstudio.com/items?itemName=ms-python.python
-  * IMPORTANT: ask a programming mentor to help configure the shared team GitHub account for your local development environment
 * PyCharm Community Edition (optional, latest)
   * Downloads: https://www.jetbrains.com/pycharm/download
   * _Note: VSCode is the standard IDE for FRC development with WPILib, but PyCharm works as an alternate option for programmers if desired_
