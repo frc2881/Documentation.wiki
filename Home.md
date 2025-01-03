@@ -1,3 +1,4 @@
 # FRC Team 2881 - The Lady Cans
 ## Software / Programming Documentation
-* Development Environment Setup
+* [Development Environment](https://github.com/frc2881/Wiki/wiki/Development-Environment)
+* [Development Resources](https://github.com/frc2881/Wiki/wiki/Development-Resources)
