@@ -26,7 +26,7 @@
 * For PyCharm Community Edition users: 
   * Clone and open a robot project locally from within PyCharm following the documented steps found at: https://www.jetbrains.com/help/pycharm/set-up-a-git-repository.html
   * Create a local Python virtual environment following the documented steps found at: https://www.jetbrains.com/help/pycharm/creating-virtual-environment.html _Note: configure the virtual environment directory path with `.venv` as the root (as opposed to `venv`) to maintain compatibility between PyCharm and Visual Studio Code environments when needed_
-* After the Python virtual environment is created and ready in either Visual Studio Code or PyCharm, access and run the the install, build, and deployment tasks for the project as needed (Command Palette in Visual Studio Code and Run Configurations in PyCharm):
+* After the Python virtual environment is created and ready in either Visual Studio Code or PyCharm, access and run the the install, build, and deployment tasks for the project as needed (Command Palette in Visual Studio Code - `Tasks: Run Task` and Run Configurations in PyCharm):
   * `Project: Init/Update Robot-Lib`
   * `Project: Install RobotPy`
   * `Project: Sync RobotPy`
