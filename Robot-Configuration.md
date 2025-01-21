@@ -1,0 +1,3 @@
+## roboRIO v1 Imaging for RobotPy
+
+When using a roboRIO v1, you must disable the NI webserver with the command `robotpy installer niweb disable` from a development virtual environment while connected to the target robot in order to ensure there is enough available memory on the device. Before reimaging the roboRIO, the NI webserver will need to enabled with the command `robotpy installer niweb enable`.
