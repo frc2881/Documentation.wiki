@@ -13,6 +13,8 @@
   * Downloads: https://code.visualstudio.com
   * _Note: this install is separate and standalone from the custom integrated version of VSCode that comes with WPILib tools_
   * Open VSCode and install the standard Python extensions: https://marketplace.visualstudio.com/items?itemName=ms-python.python
+* Visual C++ Redistributable (latest, for Windows users only)
+  * https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version
 * PyCharm Community Edition (optional, latest)
   * Downloads: https://www.jetbrains.com/pycharm/download
   * _Note: VSCode is the standard IDE for FRC development with WPILib, but PyCharm works as an alternate option for programmers if desired_
