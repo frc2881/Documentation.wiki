@@ -16,6 +16,7 @@ This is an inventory of the main hardware and electronics components currently u
 * USB Ethernet Splitter/Switch (1-2 or 1-3): https://www.amazon.com/CAPUP-Ethernet-Splitter-Simultaneously-Networking/dp/B0CBKFLJ65
 
 ## Motors
+* REV 3in MAXSwerve Module: https://www.revrobotics.com/rev-21-3005
 * REV SparkFlex Motor Controller: https://www.revrobotics.com/rev-11-2159
 * REV NEO Vortex Brushless Motor: https://www.revrobotics.com/rev-21-1652
 * REV SparkMax Motor Controller: https://www.revrobotics.com/rev-11-2158
@@ -27,3 +28,9 @@ This is an inventory of the main hardware and electronics components currently u
 * Raspberry Pi 4 Model B: https://www.raspberrypi.com/products/raspberry-pi-4-model-b
 * GPIO Terminal Block Breakout Board: https://www.amazon.com/dp/B08RDYDG6X
 
+## Sensors
+* IMU (gyroscope/accelerometer)
+  * navX2 Micro IMU/Gyro: https://pdocs.kauailabs.com/navx-micro
+  * navX2 MXP IMU/Gyro: https://pdocs.kauailabs.com/navx-mxp
+* Proximity/Distance (fixed threshold and variable range)
+  * Pololu Digital Distance Sensors: https://www.pololu.com/category/283/pololu-digital-distance-sensors
