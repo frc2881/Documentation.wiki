@@ -28,6 +28,10 @@ This is an inventory of the main hardware and electronics components currently u
 * Raspberry Pi 4 Model B: https://www.raspberrypi.com/products/raspberry-pi-4-model-b
 * GPIO Terminal Block Breakout Board: https://www.amazon.com/dp/B08RDYDG6X
 
+## Cameras
+* Arducam OV9281 Monochrome Global Shutter: https://www.amazon.com/Arducam-Distortion-Microphones-Computer-Raspberry/dp/B096M5DKY6/ref=sr_1_1
+* Arducam OV9782 Color Global Shutter: https://www.amazon.com/Arducam-Shutter-Distortion-Without-Microphones/dp/B0CLXZ29F9/ref=sr_1_1
+
 ## Sensors
 * IMU (gyroscope/accelerometer)
   * navX2 Micro IMU/Gyro: https://pdocs.kauailabs.com/navx-micro
