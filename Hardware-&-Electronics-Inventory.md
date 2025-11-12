@@ -1,6 +1,6 @@
 This is an inventory of the main hardware and electronics components currently used across FRC 2881 competition, practice/test, and demo/legacy robots. Various wires, cables, adapters, etc. are not necessarily covered here unless specific to one or more hardware components.
 
-## Controllers
+## Controller
 * NI roboRIO 1: https://docs.wpilib.org/en/stable/docs/software/roborio-info/roborio-introduction.html#roborio-introduction
 
 ## Power
