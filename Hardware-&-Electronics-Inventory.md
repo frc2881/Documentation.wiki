@@ -1,6 +1,6 @@
-This is an inventory of the important hardware and electronics components currently used across FRC 2881 competition, practice/test, and demo/legacy robots.
+This is an inventory of the main hardware and electronics components currently used across FRC 2881 competition, practice/test, and demo/legacy robots. Various wires, cables, adapters, etc. are not necessarily covered here unless specific to one or more hardware components.
 
-## Controller
+## Controllers
 * NI roboRIO 1: https://docs.wpilib.org/en/stable/docs/software/roborio-info/roborio-introduction.html#roborio-introduction
 
 ## Power
@@ -8,16 +8,22 @@ This is an inventory of the important hardware and electronics components curren
 * REV Mini Power Module (MPM): https://docs.revrobotics.com/ion-control/mpm/overview
 * REV Pneumatic Hub: https://docs.revrobotics.com/ion-control/ph/overview
 * REV Radio Power Module: https://docs.revrobotics.com/ion-control/rpm/overview
+* Pololu 5V, 5A Step-Down Voltage Regulator D24V50F5: https://www.pololu.com/product/2851
 
-## Radio
-* VH-109 FRC Radio: https://frc-radio.vivid-hosting.net/
+## Radio & Networking
+* VH-109 FRC Radio: https://frc-radio.vivid-hosting.net
 * OpenMesh OM5P Radio: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/openmesh.html#using-the-openmesh-om5p-radio
+* USB Ethernet Splitter/Switch (1-2 or 1-3): https://www.amazon.com/CAPUP-Ethernet-Splitter-Simultaneously-Networking/dp/B0CBKFLJ65
 
 ## Motors
-* REV SparkFlex Motor Controller: https://www.revrobotics.com/rev-11-2159/
-* REV NEO Vortex Brushless Motor: https://www.revrobotics.com/rev-21-1652/
-* REV SparkMax Motor Controller: https://www.revrobotics.com/rev-11-2158/
-* REV NEO V1.1 Brushless Motor: https://www.revrobotics.com/rev-21-1650/
-* REV NEO 550 Brushless Motor: https://www.revrobotics.com/rev-21-1651/
+* REV SparkFlex Motor Controller: https://www.revrobotics.com/rev-11-2159
+* REV NEO Vortex Brushless Motor: https://www.revrobotics.com/rev-21-1652
+* REV SparkMax Motor Controller: https://www.revrobotics.com/rev-11-2158
+* REV NEO V1.1 Brushless Motor: https://www.revrobotics.com/rev-21-1650
+* REV NEO 550 Brushless Motor: https://www.revrobotics.com/rev-21-1651
 
+## Coprocessors
+* Orange Pi 5 Pro: http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-Pro.html
+* Raspberry Pi 4 Model B: https://www.raspberrypi.com/products/raspberry-pi-4-model-b
+* GPIO Terminal Block Breakout Board: https://www.amazon.com/dp/B08RDYDG6X
 
