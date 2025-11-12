@@ -13,7 +13,7 @@ This is an inventory of the main hardware and electronics components currently u
 ## Radio & Networking
 * VH-109 FRC Radio: https://frc-radio.vivid-hosting.net
 * OpenMesh OM5P Radio: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/openmesh.html#using-the-openmesh-om5p-radio
-* USB Ethernet Splitter/Switch (1-2 or 1-3): https://www.amazon.com/CAPUP-Ethernet-Splitter-Simultaneously-Networking/dp/B0CBKFLJ65
+* Ethernet Splitter/Switch (USB-C power, 1-2 or 1-3): https://www.amazon.com/CAPUP-Ethernet-Splitter-Simultaneously-Networking/dp/B0CBKFLJ65
 
 ## Motors
 * REV 3in MAXSwerve Module: https://www.revrobotics.com/rev-21-3005
