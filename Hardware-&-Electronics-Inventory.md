@@ -10,7 +10,7 @@ This is an inventory of the main hardware and electronics components currently u
 * REV Radio Power Module: https://docs.revrobotics.com/ion-control/rpm/overview
 * Pololu 5V, 5A Step-Down Voltage Regulator D24V50F5: https://www.pololu.com/product/2851
 * USB-A 2.0 Pigtail 20AWG (5V/5A) Cable: https://www.amazon.com/dp/B0B67RQCPL
-* USB-C Pigtail 20AWG (5V/5A) Cable: https://www.amazon.com/gp/product/B0DMLZVC3V/ref=ox_sc_act_title_1
+* USB-C Pigtail 20AWG (5V/5A) Cable: https://www.amazon.com/Pigtail-Equipment-Installed-Replacement-Repair/dp/B0DLKR2KHQ/ref=sr_1_8
 
 ## Radio & Networking
 * VH-109 FRC Radio: https://frc-radio.vivid-hosting.net
