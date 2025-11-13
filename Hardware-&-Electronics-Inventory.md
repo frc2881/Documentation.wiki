@@ -9,6 +9,7 @@ This is an inventory of the main hardware and electronics components currently u
 * REV Pneumatic Hub: https://docs.revrobotics.com/ion-control/ph/overview
 * REV Radio Power Module: https://docs.revrobotics.com/ion-control/rpm/overview
 * Pololu 5V, 5A Step-Down Voltage Regulator D24V50F5: https://www.pololu.com/product/2851
+* USB 2.0 Pigtail 20AWG Cable: https://www.amazon.com/dp/B0B67RQCPL
 
 ## Radio & Networking
 * VH-109 FRC Radio: https://frc-radio.vivid-hosting.net
