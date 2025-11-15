@@ -42,7 +42,7 @@ This is an inventory of the main hardware and electronics components currently u
   * Pololu Digital Distance Sensors: https://www.pololu.com/category/283/pololu-digital-distance-sensors
 * NFC
   * ACR122U NFC USB Smart Card Reader: https://www.amazon.com/ACR122U-Reader-Writer-Ntag213-Software/dp/B07KRKPWYC/ref=sr_1_3
-  * Thonsen NTAG215 PVC NFC Tag Cards: https://www.amazon.com/dp/B087P24Q8K
+  * NTAG215 NFC Stickers: https://www.amazon.com/dp/B0919B4XCB
 
 ## Lighting
 * BTF-Lighting WS2812B RGB ECO LED Strip: https://www.amazon.com/dp/B088B5HF6D
