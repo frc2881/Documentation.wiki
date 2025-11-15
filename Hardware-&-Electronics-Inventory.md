@@ -40,3 +40,6 @@ This is an inventory of the main hardware and electronics components currently u
   * navX2 MXP IMU/Gyro: https://pdocs.kauailabs.com/navx-mxp
 * Proximity/Distance (fixed threshold and variable range)
   * Pololu Digital Distance Sensors: https://www.pololu.com/category/283/pololu-digital-distance-sensors
+* NFC
+  * ACR122U NFC USB Smart Card Reader: https://www.amazon.com/ACR122U-Reader-Writer-Ntag213-Software/dp/B07KRKPWYC/ref=sr_1_3
+  * Thonsen NTAG215 PVC NFC Tag Cards: https://www.amazon.com/dp/B087P24Q8K
