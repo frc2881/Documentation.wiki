@@ -31,8 +31,9 @@ This is an inventory of the main hardware and electronics components currently u
 * GPIO Terminal Block Breakout Board: https://www.amazon.com/dp/B08RDYDG6X
 
 ## Cameras
-* Arducam OV9281 Monochrome Global Shutter: https://www.amazon.com/Arducam-Distortion-Microphones-Computer-Raspberry/dp/B096M5DKY6/ref=sr_1_1
-* Arducam OV9782 Color Global Shutter: https://www.amazon.com/Arducam-Shutter-Distortion-Without-Microphones/dp/B0CLXZ29F9/ref=sr_1_1
+* Waveshare OV9281 Mono Global Shutter USB-C Camera: https://www.waveshare.com/ov9281-1mp-usb-camera-a.htm
+* Arducam OV9281 Monochrome Global Shutter USB-A Camera: https://www.amazon.com/Arducam-Distortion-Microphones-Computer-Raspberry/dp/B096M5DKY6/ref=sr_1_1
+* Arducam OV9782 Color Global Shutter USB-A Camera: https://www.amazon.com/Arducam-Shutter-Distortion-Without-Microphones/dp/B0CLXZ29F9/ref=sr_1_1
 
 ## Sensors
 * IMU (gyroscope/accelerometer)
