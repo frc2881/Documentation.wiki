@@ -29,6 +29,7 @@ This is an inventory of the main hardware and electronics components currently u
 * Orange Pi 5 Pro: http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-Pro.html
 * Raspberry Pi 4 Model B: https://www.raspberrypi.com/products/raspberry-pi-4-model-b
 * GPIO Terminal Block Breakout Board: https://www.amazon.com/dp/B08RDYDG6X
+* DVOZVO Orange Pi 5 Cooling Fan Kit: https://www.amazon.com/dp/B0C76RQGG3
 
 ## Cameras
 * Waveshare OV9281 Mono Global Shutter USB-C Camera: https://www.waveshare.com/ov9281-1mp-usb-camera-a.htm
