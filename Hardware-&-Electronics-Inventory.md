@@ -40,7 +40,7 @@ This is an inventory of the main hardware and electronics components currently u
 * IMU (gyroscope/accelerometer)
   * navX2 Micro IMU/Gyro: https://pdocs.kauailabs.com/navx-micro
   * navX2 MXP IMU/Gyro: https://pdocs.kauailabs.com/navx-mxp
-* Proximity/Distance (fixed threshold and variable range)
+* Proximity/Distance (internal/external, fixed threshold or variable range)
   * Pololu Digital LiDAR Distance Sensors: https://www.pololu.com/category/283/pololu-digital-distance-sensors
 * NFC (battery tagging/tracking)
   * ACR122U NFC USB Smart Card Reader: https://www.amazon.com/ACR122U-Reader-Writer-Ntag213-Software/dp/B07KRKPWYC/ref=sr_1_3
