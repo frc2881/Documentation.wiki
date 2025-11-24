@@ -32,7 +32,7 @@ This is an inventory of the main hardware and electronics components currently u
 * DVOZVO Orange Pi 5 Cooling Fan Kit: https://www.amazon.com/dp/B0C76RQGG3
 
 ## Cameras
-* Waveshare OV9281 Mono Global Shutter USB-C Camera: https://www.waveshare.com/ov9281-1mp-usb-camera-a.htm
+* Waveshare OV9281 Mono Global Shutter USB-C (USB 2.0) Camera: https://www.waveshare.com/ov9281-1mp-usb-camera-a.htm
 * Arducam OV9281 Monochrome Global Shutter USB-A Camera: https://www.amazon.com/Arducam-Distortion-Microphones-Computer-Raspberry/dp/B096M5DKY6/ref=sr_1_1
 * Arducam OV9782 Color Global Shutter USB-A Camera: https://www.amazon.com/Arducam-Shutter-Distortion-Without-Microphones/dp/B0CLXZ29F9/ref=sr_1_1
 
