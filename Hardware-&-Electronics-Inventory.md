@@ -10,6 +10,8 @@ This is an inventory of the main hardware and electronics components currently u
   * REV Mini Power Module (MPM): https://docs.revrobotics.com/ion-control/mpm/overview
   * REV Radio Power Module: https://docs.revrobotics.com/ion-control/rpm/overview
   * REV Pneumatic Hub: https://docs.revrobotics.com/ion-control/ph/overview
+  * Grapple Robotics MitoCANdria: https://grapplerobotics.au/product/mitocandria/
+  * Thrifty Bot Locking USB-C cable: https://www.thethriftybot.com/products/locking-usb-3-1-c-type-cable 
   * Pololu 5V, 5A Step-Down Voltage Regulator D24V50F5: https://www.pololu.com/product/2851
   * USB-A 2.0 Pigtail 20AWG (5V/5A) Power Cable: https://www.amazon.com/dp/B0B67RQCPL
   * USB-C Pigtail 20AWG (5V/5A) Power Cable: https://www.amazon.com/Pigtail-Equipment-Installed-Replacement-Repair/dp/B0DLKR2KHQ/ref=sr_1_8
